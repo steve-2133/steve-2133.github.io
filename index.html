@@ -1,1 +1,225 @@
-<a href="privacy.html">Privacy Policy</a>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traitor VR Official Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #101114;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 9%;
+            border-bottom: 1px solid #292929;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: 900;
+            letter-spacing: 3px;
+        }
+
+        .nav a {
+            color: #aaa;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+            transition: 0.2s;
+        }
+
+        .nav a:hover {
+            color: #ed414b;
+        }
+
+        .hero {
+            min-height: 650px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            background:
+                radial-gradient(
+                    ellipse at center,
+                    #382023 0%,
+                    #171518 45%,
+                    #101114 80%
+                );
+        }
+
+        .tag {
+            color: #ed414b;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 4px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: clamp(55px, 10vw, 105px);
+            font-weight: 900;
+            letter-spacing: 5px;
+            line-height: 1;
+        }
+
+        h1 span {
+            color: #ed414b;
+        }
+
+        .description {
+            color: #aaa;
+            font-size: 17px;
+            margin-top: 25px;
+            max-width: 500px;
+            line-height: 1.7;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .button {
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 13px;
+            letter-spacing: 1px;
+            border: 1px solid #ed414b;
+            color: white;
+            transition: 0.2s;
+        }
+
+        .primary {
+            background: #ed414b;
+        }
+
+        .button:hover {
+            background: white;
+            color: #111;
+            border-color: white;
+        }
+
+        .secondary {
+            background: transparent;
+        }
+
+        .about {
+            padding: 90px 20px;
+            text-align: center;
+            background: #151619;
+        }
+
+        .about h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            color: #999;
+            max-width: 600px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        footer {
+            padding: 30px 20px;
+            text-align: center;
+            color: #666;
+            font-size: 12px;
+            border-top: 1px solid #292929;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 0 5%;
+            }
+
+            .nav a {
+                margin-left: 12px;
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">TRAITOR</div>
+
+    <nav class="nav">
+        <a href="index.html">HOME</a>
+        <a href="privacy.html">PRIVACY</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <div class="tag">A MULTIPLAYER SHOOTER FOR YOU AND YOUR FRIENDS</div>
+
+    <h1>
+        TRUST NO ONE<span>.</span>
+    </h1>
+
+    <p class="description">
+        A VR shooter game inspired by Trouble in Terrorist Town.
+        Stick together as innocents and kill the traitors!
+    </p>
+
+    <div class="buttons">
+        <a href="privacy.html" class="button primary">
+            PRIVACY POLICY
+        </a>
+
+        <a href="#about" class="button secondary">
+            LEARN MORE
+        </a>
+    </div>
+
+</section>
+
+<section class="about" id="about">
+
+    <h2>WHO CAN YOU TRUST?</h2>
+
+    <p>
+        Traitor is a multiplayer PvP VR fan game inspired
+        by Trouble in Terrorist Town and Gorilla Tag.
+        Use your role to your advantage.
+    </p>
+
+</section>
+
+<footer>
+    TRAITOR © 2026. ALL RIGHTS RESERVED.
+    <br><br>
+    Fan-made project. Not affiliated with Meta or
+    the creators of Gorilla Tag.
+    <br><br>
+    <a href="privacy.html" style="color:#ed414b;">
+        Privacy Policy
+    </a>
+</footer>
+
+</body>
+</html>
